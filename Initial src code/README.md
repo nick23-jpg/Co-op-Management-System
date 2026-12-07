@@ -1,0 +1,1 @@
+This folder contains the initial source code developed for the Co-op Position Management System. It includes the individual PHP, CSS, and SQL files created during the early stages of development, before all components were fully integrated into a unified application.
